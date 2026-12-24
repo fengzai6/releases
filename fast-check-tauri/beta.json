@@ -1,27 +1,27 @@
 {
-  "version": "0.8.10-beta.1",
-  "notes": "### 🧵 许愿池上线\n\n关于页新增「许愿池」：可以发布带截图的反馈与愿望，评论、点赞、关注，并查看官方处理进展。支持搜索、分类与热度筛选，相似反馈可一键「我也需要」，未读回复会在标签上提醒。\n\n### 📅 考勤更贴近实际\n\n本地考勤预估会参考已提交的补卡审批和审批中的请假，减少迟到、漏卡和日勤奖误判。打卡情况补齐历史日期的未打卡阶段，并与快捷查看统一展示今日计划时间轴。用餐和居家自动打卡改为独立开关，可在打卡情况与设置中分别控制。\n\n### ⚡ 快捷查看更快更稳\n\n快捷查看优先读取当日计划缓存，计划加载中、无排班和读取失败时都有更明确的提示；切换账号、跨日或重新打开时不再短暂显示旧内容。\n\n### 🗂️ 周报与考核\n\n本地周报支持勾选多篇批量同步到 WeeklyReport，并展示进度与失败清单。考核页的互评分类集中展示并标出待提交人数，切换考评对象或页签后会保留草稿与选择。\n\n### 🔐 密码更省心\n\n修改 OA 密码后，考核与自动续期会引导更新本机保存的密码并自动恢复，不再反复尝试旧密码；账号菜单新增「更新密码」入口，周报登录会提醒使用 WeeklyReport 账号密码。\n\n### 🛠️ 更多修复\n\n- 修复考核页切换页签后丢失草稿、批量处理覆盖当前编辑及考勤扣分明细异常的问题\n- 修复最终考勤全零占位覆盖本地打卡记录，以及分钟级打卡时间未被识别的问题\n- 修复 macOS 更新安装后可能仍运行旧版本的问题",
-  "pub_date": "2026-12-23T15:44:35.928Z",
+  "version": "0.8.10",
+  "notes": "**「许愿池」上线**\n关于页新增许愿池，可以直接带图提需求、报问题，或给感兴趣的内容点赞、关注与评论；有人回复或官方更新进展时会在标签上提醒。匿名发言会附带区分码并标出楼主，昵称支持一键随机。\n\n**加班进度与月度统计**\n- 顶栏加班进度条支持分阶段随机表情与心情短语，悬浮即可看到本月带薪加班剩余小时数。\n- 月度统计支持按月记录和单独调整带薪加班封顶小时数，超出封顶的部分不再误计入带薪时长与收益。\n\n**考勤、打卡与快捷查看**\n- 用餐和居家自动打卡拆分为独立开关，可分别控制。\n- 漏打卡审批证据支持本地缓存与后台预热，隔天打开即可准确看到预计扣款；同步修复考勤全零占位覆盖本地记录、分钟级时间未识别及跨月补录受限的问题。\n- 打卡情况与快捷查看统一展示今日计划时间轴，优化历史缺失阶段补齐、加载提示与切号/跨日刷新稳定性。\n\n**周报、考核与账号体验**\n- 本地周报支持多选批量同步到 WeeklyReport，并清晰展示同步进度与失败清单。\n- 考核互评集中展示待提交人数并保留切换草稿；修改 OA 密码后会自动引导更新本机密码并恢复续期。\n- 优化登录超时处理、远程连接重连稳定性，并修复退出失败无法切回账号及 macOS 更新后偶发运行旧版本的问题。",
+  "pub_date": "2026-12-24T06:12:25.079Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM1hZVTV5T3hEOEtka3pqSW1PQkNRenNKV1o0aGdaYUFDUWwvTFhQaUhkVmVaeWZUUDM2Vm5mdkhIQlVLU0xxNUswUDJjRGlhSEJSZGhEYVdSTE1KSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NjM4CWZpbGU6ZmFzdC1jaGVjay10YXVyaV8wLjguMTAtYmV0YS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjguMTAtYmV0YS4xCnlrL1VUWG5sYWoxNElwOVJqVklHYzJKQzM5OGExVWZFUVhoUENzVUhXU00zeXpiRHRYZEU0emllQ04zdWYyZ21wSXRQbDB4YzhvZmtkcWRiVmVrU0F3PT0K",
-      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10-beta.1/fast-check-tauri_0.8.10-beta.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM1Vuc3h4b2ZyZ04vaTNiTGRiS2tKK0VOYW1UYWFFUnlhM0hCbFpmaVY3YU1pakY3VHp1ek85dy9oYWpkM1BkWWt1SXhjd3pqZnlXb29mRHh6clViM3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNzIzCWZpbGU6ZmFzdC1jaGVjay10YXVyaV8wLjguMTBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuOC4xMAo1RWVTelpwUUdncHQ2SXNjNnZySHJweW9FeWN0U1pzanBkYllvR2tFZWVxOUJSVmVFUDhwSVpyUnE4MjZBVWNzLzQxeHRtdEMyTVZoM0dCRndIWlFEQT09Cg==",
+      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10/fast-check-tauri_0.8.10_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM1hZVTV5T3hEOEtka3pqSW1PQkNRenNKV1o0aGdaYUFDUWwvTFhQaUhkVmVaeWZUUDM2Vm5mdkhIQlVLU0xxNUswUDJjRGlhSEJSZGhEYVdSTE1KSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NjM4CWZpbGU6ZmFzdC1jaGVjay10YXVyaV8wLjguMTAtYmV0YS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjguMTAtYmV0YS4xCnlrL1VUWG5sYWoxNElwOVJqVklHYzJKQzM5OGExVWZFUVhoUENzVUhXU00zeXpiRHRYZEU0emllQ04zdWYyZ21wSXRQbDB4YzhvZmtkcWRiVmVrU0F3PT0K",
-      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10-beta.1/fast-check-tauri_0.8.10-beta.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM1Vuc3h4b2ZyZ04vaTNiTGRiS2tKK0VOYW1UYWFFUnlhM0hCbFpmaVY3YU1pakY3VHp1ek85dy9oYWpkM1BkWWt1SXhjd3pqZnlXb29mRHh6clViM3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNzIzCWZpbGU6ZmFzdC1jaGVjay10YXVyaV8wLjguMTBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuOC4xMAo1RWVTelpwUUdncHQ2SXNjNnZySHJweW9FeWN0U1pzanBkYllvR2tFZWVxOUJSVmVFUDhwSVpyUnE4MjZBVWNzLzQxeHRtdEMyTVZoM0dCRndIWlFEQT09Cg==",
+      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10/fast-check-tauri_0.8.10_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM2U3ZUlMb2N6eG1hd1R5NEFNYjZYM3BvYWlnc3VNYVQ4Skoyam1hbFp1V2llbzdyUmk5MitaRnBsY3lwNmsvNUtmWU1oSmtqakYyQklhOFNlV09xNFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NjM4CWZpbGU6ZmFzdC1jaGVjay10YXVyaV8wLjguMTAtYmV0YS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMTAtYmV0YS4xCkp1SVZhVWowSDFPYXcyQkRuazVFdUcvYkpKY2dOSnpaWEMxOENidEJSUk1nMmlJTzV5N0JRbDVGUTBTR2JlZVFsMnN1U0JHRzNDWEVZUFZoVXdvZURRPT0K",
-      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10-beta.1/fast-check-tauri_0.8.10-beta.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM2VnZmNxUjNUZXFkS20wK2FFNnJaZk9TTWd5N085czdHam0vS0tGcVV0WHBDZ0JNSzQ3K2F4YzNsYlhUbTd4L0JHSkVIY3JaaEF1YUFLelRXQ1NFU1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNzIzCWZpbGU6ZmFzdC1jaGVjay10YXVyaV8wLjguMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4xMAp0MFBsSzdjSUlqOVB2SUdieXp3cDZmb0V6ZU5wVnV3NUVQS1VZaVdyNXhtem5pU0VTdi8vTkJDazF0ZUs4U2tnUDVGdmh3Y3ZTdXgxQkJoN1hPMTRBUT09Cg==",
+      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10/fast-check-tauri_0.8.10_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM2ZtS0R6ZG8xUmZhL0lWZGl6TUZrSkY0MTVhQi9jVXBjeVlBeGdka1NFQnpDOEZUcDdaTjBjb3M3OHlEcmRpSjA2SWgvSDVCVG9EeGZzYW5TdUhJRVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNjM1CWZpbGU6ZmFzdC1jaGVjay10YXVyaS5hcHAudGFyLmd6CXZlcnNpb246MC44LjEwLWJldGEuMQpPaENZa1QvQnNDcEtSWWVmT1BpM3RxTDdGUmdiNXlEcUhnNGp3M2V3MDNyTzUzbDRxRGdGYS9zVTRibWJEQmNMMVhuKzFGLzJIL1RiTkhOVlJzUUZDUT09Cg==",
-      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10-beta.1/fast-check-tauri_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM2IwSm8vdXRKSGJ6c0NVT3k2ZklXOGU1Z0FQaXM0Q3psS2VmYW0zRURiZzFIZ05yMnBxM3ZMQjhlQ3BzTkxUVzFuWEptYUtEV2NXVEhOTXAzQndkYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNzM3CWZpbGU6ZmFzdC1jaGVjay10YXVyaS5hcHAudGFyLmd6CXZlcnNpb246MC44LjEwCnIvRkxrYXk3YWFsVnZBZHdqM3ZXVnpCYlc1a3RFaXRuUVZmNGV3dTRxanV2SmsrQVdmZGw3SFg0T3lJT3NmUHhnN2V4eWs4RkRBcUVIR0xlVG9WZkJRPT0K",
+      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10/fast-check-tauri_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM2ZtS0R6ZG8xUmZhL0lWZGl6TUZrSkY0MTVhQi9jVXBjeVlBeGdka1NFQnpDOEZUcDdaTjBjb3M3OHlEcmRpSjA2SWgvSDVCVG9EeGZzYW5TdUhJRVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNjM1CWZpbGU6ZmFzdC1jaGVjay10YXVyaS5hcHAudGFyLmd6CXZlcnNpb246MC44LjEwLWJldGEuMQpPaENZa1QvQnNDcEtSWWVmT1BpM3RxTDdGUmdiNXlEcUhnNGp3M2V3MDNyTzUzbDRxRGdGYS9zVTRibWJEQmNMMVhuKzFGLzJIL1RiTkhOVlJzUUZDUT09Cg==",
-      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10-beta.1/fast-check-tauri_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMnVFay9OMU1iM2IwSm8vdXRKSGJ6c0NVT3k2ZklXOGU1Z0FQaXM0Q3psS2VmYW0zRURiZzFIZ05yMnBxM3ZMQjhlQ3BzTkxUVzFuWEptYUtEV2NXVEhOTXAzQndkYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkyNzM3CWZpbGU6ZmFzdC1jaGVjay10YXVyaS5hcHAudGFyLmd6CXZlcnNpb246MC44LjEwCnIvRkxrYXk3YWFsVnZBZHdqM3ZXVnpCYlc1a3RFaXRuUVZmNGV3dTRxanV2SmsrQVdmZGw3SFg0T3lJT3NmUHhnN2V4eWs4RkRBcUVIR0xlVG9WZkJRPT0K",
+      "url": "https://github.com/fengzai6/releases/releases/download/fast-check-tauri-v0.8.10/fast-check-tauri_aarch64.app.tar.gz"
     }
   }
 }
